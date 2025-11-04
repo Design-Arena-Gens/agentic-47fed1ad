@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --discord-dark: #2f3136;
+  --discord-darker: #202225;
+  --discord-darkest: #18191c;
+  --discord-accent: #5865f2;
+  --discord-accent-hover: #4752c4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--discord-darkest);
+  color: #dcddde;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
